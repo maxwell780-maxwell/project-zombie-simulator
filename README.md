@@ -15,6 +15,8 @@ how can i install go to the releases tab click on the tag and you'll see the rel
 
 NOTE this mod can CRASH your game unpredictably SO BE AWARE
 
+another thing there is a recent multiplayer update now im not sure if the multiplayer update is working but i tested it with the npc player addon from curseforge so your going have to take my word for it
+
 ANOTHER NOTE SINCE THIS IS A REPO OF https://github.com/Spiderman31807/Zombie-Infection IT HAS THE SAME NAME AND SAME INFO AND SAME dicky hoo.
 
 how to become a zombie without commands?  simple let drowned or default zombie or husk attack you after the player dies they become a zombie simple as that :D although you can become a baby variant via a command 
